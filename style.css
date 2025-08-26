@@ -1,0 +1,277 @@
+.inter {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+.inters4 {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: Medium;
+}
+.bebas-neue-regular {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 250px;
+}
+.bebas-neue-regular1 {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 80px;
+}
+
+.hanuman {
+  font-family: "Hanuman", serif;
+  font-size: 64px;
+  font-weight: 900;
+  font-style: normal;
+}
+.navigation {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-around;
+}
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.section1 {
+  background-image: url(HeroImage.png);
+  height: 850px;
+  width: 100%;
+  background-size: cover;
+}
+.white {
+  color: white;
+}
+.column {
+  display: flex;
+  flex-direction: column;
+}
+.columntextcenter {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+.row {
+  display: flex;
+  flex-direction: row;
+}
+.links {
+  gap: 24px;
+}
+.section2 {
+  background-image: url(/6bb474b8f154e12ab10e74d534a188674e4d8b4c.png);
+  height: 500px;
+  width: 100%;
+  background-size: cover;
+  gap: 10px;
+}
+.card {
+  text-align: center;
+  overflow: hidden;
+  height: 370px;
+  width: 275.5px;
+  border-radius: 40px;
+}
+.card img {
+  width: 100%;
+  height: 370px;
+  object-fit: cover;
+}
+.card:hover {
+  transform: translateY(10px) scale(0.95);
+  box-shadow: rgba(41, 114, 139, 0.25);
+}
+.section3 {
+  height: 1022px;
+  width: 100%;
+  background-image: url(Roadmap.png);
+  background-size: cover;
+}
+.s3headdiv {
+  width: 100%;
+  height: 100px;
+}
+.s3headdiv h1,
+p {
+  margin-bottom: 0;
+}
+.s3headdiv p {
+  margin: 0;
+}
+.s3middiv {
+  height: 800;
+  width: 100%;
+  align-items: flex-end;
+  justify-content: center;
+}
+.s3inmiddiv {
+  width: 1200px;
+  height: 800px;
+  display: flex;
+  justify-content: space-between;
+}
+.s3box {
+  gap: 45px;
+}
+.s3chosebox {
+  width: 100%;
+  align-items: flex-start;
+  gap: 20px;
+  flex-shrink: 0;
+}
+.relative {
+  position: relative;
+}
+
+.s3chosebody {
+  width: 513px;
+  height: 112px;
+  border-radius: 120px;
+  padding: 30px;
+  padding-left: 0;
+}
+.s3incolor {
+  padding-left: 30px;
+  height: 48px;
+  width: 483px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.s3chosebodycolor1 {
+  background-color: rgba(238, 233, 217, 1);
+}
+.s3chosebodycolor2 {
+  background-color: rgba(139, 184, 193, 0.8);
+}
+.s3chosebodycolor3 {
+  background-color: rgba(238, 233, 217, 1);
+}
+.s3chosebodycolor4 {
+  background-color: rgba(139, 192, 189, 0.8);
+}
+.s3chosebodycolor5 {
+  background-color: rgba(151, 204, 224, 0.8);
+}
+.daybox {
+  height: 48px;
+  width: 52px;
+  background-color: white;
+  border-radius: 100px;
+}
+.locationbox {
+  height: 48px;
+  width: 217px;
+  gap: 4px;
+}
+.ner {
+  height: 29px;
+  width: 217px;
+}
+.lockpin {
+  height: 15px;
+  width: 94px;
+  gap: 12px;
+}
+.namepin img {
+  height: 14px;
+  width: 14px;
+}
+.aimag p {
+  height: 15px;
+  width: 68px;
+  margin: 0px;
+}
+.daybox p {
+  margin-left: 6px;
+}
+.absolute {
+  position: absolute;
+}
+.pos1 {
+  left: 900px;
+  bottom: 200px;
+}
+.pos2 {
+  left: 550px;
+  top: 120px;
+}
+.pos3 {
+  left: 780px;
+  bottom: 280px;
+}
+.pos4 {
+  left: 440px;
+  bottom: 200px;
+}
+.pos5 {
+  bottom: 420px;
+  left: 450px;
+}
+.absolute {
+  display: none;
+}
+.s3chosebodycolor1:hover ~ .pos1 {
+  display: block;
+}
+.s3chosebodycolor2:hover ~ .pos3 {
+  display: block;
+}
+.s3chosebodycolor3:hover ~ .pos2 {
+  display: block;
+}
+.s3chosebodycolor4:hover ~ .pos4 {
+  display: block;
+}
+.s3chosebodycolor5:hover ~ .pos5 {
+  display: block;
+}
+
+.s4background {
+  height: 1120px;
+  background-image: url(/footer.png);
+}
+.s4middiv {
+  height: 600px;
+  width: 100%;
+}
+.s4inmiddiv {
+  height: 527px;
+  width: 1200px;
+}
+.cards4 {
+  height: 527px;
+  width: 384px;
+  border-radius: 40px;
+  background-color: white;
+}
+.s4cardhead {
+  width: 384px;
+  height: 92px;
+  gap: 16px;
+  padding: 0;
+}
+.s4cardheadicon {
+  width: 36px;
+  height: 36px;
+  background-image: url(/IconButton\ 1.png);
+  background-size: cover;
+}
+.s4cardheadtext {
+  margin: 0px;
+  width: 141px;
+  height: 22xp;
+}
+.s4cardbody {
+  width: 384px;
+  height: 435px;
+  justify-content: space-between;
+}
